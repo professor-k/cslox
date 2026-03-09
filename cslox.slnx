@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AstGenerator/AstGenerator.csproj" Id="5156d319-2bc2-4b26-ab88-25ae7a4f914a" />
+  <Project Path="cslox\cslox.csproj" DisplayName="CsLox" />
+</Solution>
